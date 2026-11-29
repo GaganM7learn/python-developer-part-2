@@ -27,4 +27,4 @@ def delete_hero(hero_id: int, session : Session = Depends(get_session)):
 
     session.delete(db_hero)
     session.commit()
-    return {"message" : "Hero deleted successfully"}
+    return {"message" : "Hero deleted successfully"}S
