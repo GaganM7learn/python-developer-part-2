@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Employee Registration
+        </title>
+    </head>
+    <body>
+        <h1>Employee Registration Form</h1>
+        <form>
+            <label>Employee Name:</label>
+            <input type="text" name="name"
+             minlength="3" required>
+
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" name="age"
+              min="18" max="60" required>
+
+            <br><br>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone"
+              pattern="[0-9]{10}"
+              placeholder="Enter 10 digits" required>
+              <br><br>
+
+            <label>Username:</label>
+            <input type="text" name="username"
+              minlength="4" maxlength="12" required>
+            <br><br>
+
+            <button type="submit">Register</button>
+
+            
+        </form>
+    </body>
+</html>
